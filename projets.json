@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titre": "World Guide",
+    "description": "Application web de découverte de voyages et planification d'itinéraires.",
+    "lien": "#projects"
+  },
+  {
+    "id": 2,
+    "titre": "Deviner un nombre entre 1 et 100",
+    "description": "Mini-jeu interactif développé pour pratiquer la logique conditionnelle et les boucles.",
+    "lien": "#projects"
+  },
+  {
+    "id": 3,
+    "titre": "Mon Blog",
+    "description": "Application de gestion d'articles et catégories avec PHP et modélisation relationnelle.",
+    "lien": "#projects"
+  }
+]
