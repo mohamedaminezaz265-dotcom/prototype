@@ -10,9 +10,9 @@
     <header>
         <h1>ZMA <span>.</span></h1>
         <nav>
-            <?php foreach ($links as $link): ?>
-                <a href="<?= htmlspecialchars($link['lien']) ?>">
-                    <?= htmlspecialchars($link['titre']) ?>
+            <?php foreach($links as $link): ?>
+                <a href="<?= $link['lien'] ?>">
+                    <?= $link['titre'] ?>
                 </a>
             <?php endforeach; ?>
         </nav>
@@ -21,37 +21,35 @@
     <section id="about">
         <h1>ZAZ MOHAMED AMINE</h1>
         <h2>QUI JE SUIS ?</h2>
-        <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi in qui saepe debitis omnis sit praesentium quo repellendus doloremque atque. Aspernatur maxime libero, aut vero ab totam sed ipsa voluptatem.
-        </p>
-        <h2 id="titre_projets">Mes Projets</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi in qui saepe debitis omnis sit praesentium quo repellendus doloremque atque. Aspernatur maxime libero, aut vero ab totam sed ipsa voluptatem.</p>
+        <br><br>
+        <h1 id="titre_projets">Mes Projets</h1>
     </section>
 
     <section id="projects">
-        <?php foreach ($projets as $project): ?>
+        <?php foreach($projets as $project): ?>
             <article class="card">
-                <h3><?= htmlspecialchars($project['titre']) ?></h3>
-                <p><?= htmlspecialchars($project['description']) ?></p>
-                <a href="<?= htmlspecialchars($project['lien'] ?? '#') ?>">Explorer</a>
-            </article>
+                <h3><?= $project['titre'] ?></h3>
+                <?= $project['description'] ?><br><br>
+                <a href="<?= $project['lien'] ?>">Explorer</a>
+                <br><br>
+            </article><br>
         <?php endforeach; ?>
     </section>
 
     <section id="contact">
-        <h2>Contact :</h2>
+        <h1>Contact :</h1>
         <ul>
-            <?php foreach ($contacts as $contact): ?>
+            <?php foreach($contacts as $contact): ?>
                 <li>
-                    <a href="<?= htmlspecialchars($contact['lien']) ?>">
-                        <?= htmlspecialchars($contact['titre']) ?>
-                    </a>
+                    <a href="<?= $contact['lien'] ?>"><?= $contact['titre'] ?></a>
                 </li>
             <?php endforeach; ?>
         </ul>
     </section>
 
     <footer>
-        <p>&copy; ZAZ MOHAMED AMINE 2026</p>
+        <h1>&copy; ZAZ MOHAMED AMINE 2026</h1>
     </footer>
 </body>
 </html>
